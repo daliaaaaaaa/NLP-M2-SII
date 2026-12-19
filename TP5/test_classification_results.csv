@@ -1,0 +1,42 @@
+article_id,filename,true_class,true_class_name,predicted_class,predicted_class_name,correct,confidence
+1,Article_1,3,Hybrid: Metaheuristics + ML/DL,1,Metaheuristics,❌,100.0%
+2,Article_2,1,Metaheuristics,1,Metaheuristics,✅,100.0%
+3,Article_3,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,97.3%
+4,Article_4,1,Metaheuristics,1,Metaheuristics,✅,100.0%
+5,Article_5,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,100.0%
+6,Article_6,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,100.0%
+7,Article_7,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,100.0%
+8,Article_8,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,100.0%
+9,Article_9,1,Metaheuristics,1,Metaheuristics,✅,100.0%
+10,Article_10,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,100.0%
+11,Article_11,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,100.0%
+12,Article_12,1,Metaheuristics,3,Hybrid: Metaheuristics + ML/DL,❌,100.0%
+13,Article_13,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,100.0%
+14,Article_14,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,99.9%
+15,Article_15,4,Others,2,Machine & Deep Learning,❌,100.0%
+16,Article_16,3,Hybrid: Metaheuristics + ML/DL,3,Hybrid: Metaheuristics + ML/DL,✅,100.0%
+17,Article_17,4,Others,4,Others,✅,99.9%
+18,Article_18,1,Metaheuristics,3,Hybrid: Metaheuristics + ML/DL,❌,92.7%
+19,Article_19,4,Others,2,Machine & Deep Learning,❌,100.0%
+20,Article_20,1,Metaheuristics,1,Metaheuristics,✅,100.0%
+21,Article_21,1,Metaheuristics,2,Machine & Deep Learning,❌,100.0%
+22,Article_22,4,Others,1,Metaheuristics,❌,99.9%
+23,Article_23,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,93.2%
+24,Article_24,3,Hybrid: Metaheuristics + ML/DL,3,Hybrid: Metaheuristics + ML/DL,✅,100.0%
+25,Article_25,4,Others,2,Machine & Deep Learning,❌,100.0%
+26,Article_26,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,87.0%
+27,Article_27,1,Metaheuristics,1,Metaheuristics,✅,100.0%
+28,Article_28,1,Metaheuristics,3,Hybrid: Metaheuristics + ML/DL,❌,100.0%
+29,Article_29,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,100.0%
+30,Article_30,2,Machine & Deep Learning,4,Others,❌,99.6%
+31,Article_31,4,Others,3,Hybrid: Metaheuristics + ML/DL,❌,99.7%
+32,Article_32,1,Metaheuristics,1,Metaheuristics,✅,99.8%
+33,Article_33,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,99.9%
+34,Article_34,4,Others,2,Machine & Deep Learning,❌,100.0%
+35,Article_35,4,Others,2,Machine & Deep Learning,❌,100.0%
+36,Article_36,4,Others,2,Machine & Deep Learning,❌,100.0%
+37,Article_37,4,Others,2,Machine & Deep Learning,❌,100.0%
+38,Article_38,4,Others,3,Hybrid: Metaheuristics + ML/DL,❌,100.0%
+39,Article_39,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,100.0%
+40,Article_40,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,100.0%
+41,Article_41,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,74.1%

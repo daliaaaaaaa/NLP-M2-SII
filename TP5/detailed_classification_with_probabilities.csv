@@ -1,0 +1,42 @@
+Article_ID,True_Class,True_Class_Name,Predicted_Class,Predicted_Class_Name,Correct,log10_P(c=1|d),P(c=1|d),log10_P(c=2|d),P(c=2|d),log10_P(c=3|d),P(c=3|d),log10_P(c=4|d),P(c=4|d)
+1,3,Hybrid: Metaheuristics + ML/DL,1,Metaheuristics,❌,-596.83,1.0000,-609.68,0.0000,-613.09,0.0000,-613.54,0.0000
+2,1,Metaheuristics,1,Metaheuristics,✅,-628.04,1.0000,-684.81,0.0000,-659.45,0.0000,-691.60,0.0000
+3,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,-506.26,0.0270,-510.99,0.0000,-504.70,0.9730,-510.95,0.0000
+4,1,Metaheuristics,1,Metaheuristics,✅,-595.86,1.0000,-621.29,0.0000,-614.91,0.0000,-619.48,0.0000
+5,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-557.01,0.0000,-530.59,1.0000,-543.16,0.0000,-549.86,0.0000
+6,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,-544.78,0.0000,-526.45,0.0000,-516.13,1.0000,-529.24,0.0000
+7,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-415.62,0.0000,-401.79,1.0000,-408.69,0.0000,-413.42,0.0000
+8,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-238.64,0.0000,-230.57,0.9999,-234.67,0.0001,-238.49,0.0000
+9,1,Metaheuristics,1,Metaheuristics,✅,-485.25,1.0000,-492.25,0.0000,-493.23,0.0000,-501.32,0.0000
+10,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,-342.01,0.0000,-327.78,0.0000,-319.41,1.0000,-333.34,0.0000
+11,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-505.98,0.0000,-458.49,1.0000,-468.65,0.0000,-484.99,0.0000
+12,1,Metaheuristics,3,Hybrid: Metaheuristics + ML/DL,❌,-665.84,0.0000,-653.38,0.0000,-640.03,1.0000,-656.11,0.0000
+13,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-520.74,0.0000,-478.36,1.0000,-496.17,0.0000,-497.07,0.0000
+14,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-681.54,0.0000,-649.59,0.9994,-652.83,0.0006,-663.66,0.0000
+15,4,Others,2,Machine & Deep Learning,❌,-400.62,0.0000,-387.96,1.0000,-392.89,0.0000,-399.64,0.0000
+16,3,Hybrid: Metaheuristics + ML/DL,3,Hybrid: Metaheuristics + ML/DL,✅,-585.23,0.0000,-563.97,0.0000,-559.56,1.0000,-585.38,0.0000
+17,4,Others,4,Others,✅,-306.00,0.0000,-306.76,0.0000,-304.28,0.0011,-301.30,0.9989
+18,1,Metaheuristics,3,Hybrid: Metaheuristics + ML/DL,❌,-378.96,0.0000,-372.82,0.0732,-371.72,0.9268,-379.91,0.0000
+19,4,Others,2,Machine & Deep Learning,❌,-459.56,0.0000,-442.92,1.0000,-452.69,0.0000,-453.79,0.0000
+20,1,Metaheuristics,1,Metaheuristics,✅,-412.09,0.9998,-420.48,0.0000,-418.33,0.0000,-415.80,0.0002
+21,1,Metaheuristics,2,Machine & Deep Learning,❌,-428.32,0.0000,-419.97,1.0000,-424.77,0.0000,-428.18,0.0000
+22,4,Others,1,Metaheuristics,❌,-317.80,0.9988,-320.72,0.0012,-331.25,0.0000,-331.36,0.0000
+23,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,-545.84,0.0000,-516.83,0.0682,-515.69,0.9318,-531.49,0.0000
+24,3,Hybrid: Metaheuristics + ML/DL,3,Hybrid: Metaheuristics + ML/DL,✅,-535.88,0.0000,-529.90,0.0000,-523.16,1.0000,-540.54,0.0000
+25,4,Others,2,Machine & Deep Learning,❌,-269.98,0.0000,-248.24,1.0000,-257.82,0.0000,-257.32,0.0000
+26,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-472.53,0.0000,-437.93,0.8700,-438.75,0.1300,-449.18,0.0000
+27,1,Metaheuristics,1,Metaheuristics,✅,-522.91,1.0000,-543.88,0.0000,-543.04,0.0000,-546.42,0.0000
+28,1,Metaheuristics,3,Hybrid: Metaheuristics + ML/DL,❌,-311.06,0.0002,-314.02,0.0000,-307.27,0.9998,-311.36,0.0001
+29,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-373.98,0.0000,-350.94,1.0000,-360.62,0.0000,-371.67,0.0000
+30,2,Machine & Deep Learning,4,Others,❌,-719.21,0.0000,-685.48,0.0002,-684.17,0.0036,-681.73,0.9963
+31,4,Others,3,Hybrid: Metaheuristics + ML/DL,❌,-419.28,0.0000,-412.54,0.0018,-409.81,0.9967,-412.65,0.0015
+32,1,Metaheuristics,1,Metaheuristics,✅,-315.91,0.9981,-327.86,0.0000,-318.63,0.0019,-324.88,0.0000
+33,2,Machine & Deep Learning,3,Hybrid: Metaheuristics + ML/DL,❌,-433.91,0.0000,-400.93,0.0008,-397.84,0.9992,-414.01,0.0000
+34,4,Others,2,Machine & Deep Learning,❌,-489.71,0.0000,-470.15,1.0000,-475.62,0.0000,-481.47,0.0000
+35,4,Others,2,Machine & Deep Learning,❌,-391.40,0.0000,-369.95,1.0000,-385.56,0.0000,-374.78,0.0000
+36,4,Others,2,Machine & Deep Learning,❌,-441.04,0.0000,-431.64,1.0000,-442.48,0.0000,-440.66,0.0000
+37,4,Others,2,Machine & Deep Learning,❌,-456.54,0.0000,-448.60,1.0000,-454.12,0.0000,-454.97,0.0000
+38,4,Others,3,Hybrid: Metaheuristics + ML/DL,❌,-410.45,0.0000,-407.03,0.0000,-402.67,0.9998,-406.64,0.0001
+39,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-525.47,0.0000,-502.33,1.0000,-507.30,0.0000,-513.33,0.0000
+40,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-447.67,0.0000,-418.02,1.0000,-422.32,0.0000,-435.88,0.0000
+41,2,Machine & Deep Learning,2,Machine & Deep Learning,✅,-349.05,0.0000,-330.70,0.7411,-331.16,0.2589,-345.70,0.0000
